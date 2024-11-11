@@ -1,2 +1,1 @@
-Feature code
-### `System.out.println("Hola Mundo");`
+Esto es un pie de página que se ve en toda la documentación
