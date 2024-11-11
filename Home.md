@@ -1,3 +1,3 @@
 Objetivos del proyecto
 
-Recursos
+[Recursos](https://github.com/MiguelFdezHdez/GitHub/wiki/Recursos)
