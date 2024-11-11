@@ -1,6 +1,3 @@
-Welcome to the GitHub wiki!
+Objetivos del proyecto
 
-
-
-
-Y esto qué
+Recursos
